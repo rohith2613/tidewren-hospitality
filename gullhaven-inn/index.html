@@ -14,5 +14,19 @@ footer{padding:30px 6vw;background:var(--sea-d);color:#d7e3e6;font:15px Helvetic
 <section id="stay"><h2>Your stay</h2><div class="grid"><div><h3>Check-in and check-out</h3><p>Check-in from 4:00 PM, check-out by 11:00 AM. The front desk is open 7 AM to 10 PM.</p></div><div><h3>Breakfast</h3><p>Included: 7:00 to 9:30 AM, with Dungeness crab omelettes on weekends.</p></div><div><h3>EV charging</h3><p>Two Level 2 chargers, free for guests. Ask at the desk to reserve one.</p></div></div></section>
 <section id="policies" class="alt"><h2>Policies</h2><ul><li><b>Payment:</b> the full stay is charged when you book.</li><li><b>Cancellation:</b> free until 48 hours before arrival.</li><li><b>Pets:</b> sorry, no pets. Service animals are always welcome.</li><li><b>Children:</b> welcome; the loft is 18+.</li></ul></section>
 <section id="find-us"><h2>Find us</h2><p>2210 Gullhaven Way, Newport, OR 97365<br>Front desk: (541) 555-0177, 7 AM to 10 PM. Email: hello@gullhaveninn.example</p><p>We also sell rooms on Booking.com.</p></section><footer>© 2026 Gullhaven Inn · part of <a href="../">Tidewren Hospitality</a> · demo website for testing</footer>
-<!-- WEBCHAT -->
+<!-- Dextr web chat: Gullhaven Inn. Paste before </body> on every page where the chat should appear. -->
+<script src="https://code.dextr.ai/js/chatbot-1.0.5.min.js"></script>
+<script>
+  Chatbot.init({
+    apiUrl: "https://support-ops.dextr.ai/webhook/chat/gullhaven_inn",
+    themeColor: "#143845",
+    textColor: "#ffffff",
+    backgroundColor: "#ffffff",
+    welcomeText: "Hi, I'm Danny from Gullhaven Inn. Ask me about rooms, prices or your stay.",
+    chatBanner: {
+      text: "Hi, I'm Danny",
+      subtext: "Gullhaven Inn. Ask me about rooms, prices or your stay."
+    }
+  });
+</script>
 </body></html>
