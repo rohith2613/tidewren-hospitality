@@ -15,4 +15,19 @@ footer{padding:30px 6vw;background:var(--sea-d);color:#d7e3e6;font:15px Helvetic
 <section id="policies" class="alt"><h2>Policies</h2><ul><li><b>Dogs:</b> up to two dogs in cottages 1 to 3, $25 per stay.</li><li><b>Cancellation:</b> free until 7 days before arrival.</li><li><b>No smoking</b> inside the cottages.</li></ul></section>
 <section id="find-us"><h2>Find us</h2><p>96 Dune Grass Road, Bandon, OR 97411<br>Office: (541) 555-0129, 8 AM to 9 PM.</p></section><footer>© 2026 Saltgrass Cottages · part of <a href="../">Tidewren Hospitality</a> · demo website for testing</footer>
 <!-- WEBCHAT -->
+<!-- Dextr web chat: Saltgrass Cottages. Paste before </body> on every page where the chat should appear. -->
+<script src="https://code.dextr.ai/js/chatbot-1.0.5.min.js"></script>
+<script>
+  Chatbot.init({
+    apiUrl: "https://support-ops.dextr.ai/webhook/chat/saltgrass_cottages",
+    themeColor: "#143845",
+    textColor: "#ffffff",
+    backgroundColor: "#ffffff",
+    welcomeText: "Hi, I'm Danny from Saltgrass Cottages. Ask me about your stay, or to request a booking.",
+    chatBanner: {
+      text: "Hi, I'm Danny",
+      subtext: "Saltgrass Cottages. Ask me about your stay, or to request a booking."
+    }
+  });
+</script>
 </body></html>
